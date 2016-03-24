@@ -1,14 +1,37 @@
+This document tracks the progress of the Windows 10 Tabris.js client development. 
+
+The [first part](#Windows-only-API) documents experimental API not available on the other clients. These are subject to change until the client is out of alpha development.
+
+The [second part](#Existing-Tabris-js-API-Support) documents which established Tabris.js is already supported by the Windows 10 client. 
+
 Windows-only API
 ================
 # Widget
 ## Properties
+
 ### win_theme 
 Allowed values are "light", "dark" and "default". 
 Initial value is "default".
 When set to default the theme is inherited from the parent, or in case of `tabris.ui` (which is the root element) from the OS settings. 
 
+# tabris.ui
+## Properties
 
+### win_toolbarTheme
+Allowed values are "light", "dark" and "default". 
+Initial value is "default".
+Same as above, but since the toolbar is not a separate widget in the tabris API, an additional property is required.
 
+# Drawer
+## Properties
+
+### win_DisplayMode
+Allowed values are "overlay", "compactOverlay". 
+Initial value is "overlay".
+The value "overlay" matches the android/iOs behavior. With "compactOverlay" the the drawer never completely closes but stays partially visible (currently 48px). More modes could be supported in the future.
+
+### win_buttonBackground
+The background color of the button that opens the drawer.
 
 Existing Tabris.js API Support
 ==============================
