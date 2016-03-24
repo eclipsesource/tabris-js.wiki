@@ -122,7 +122,7 @@ Existing Tabris.js API Support
  * [x] readystatechange (:exclamation: partial - not triggered in all cases)
  * [x] load
  * [x] loadend
- * [x] progress (:exclamation: partial)
+ * [x] progress (:exclamation: partial - not triggered in all cases)
  * [x] abort (:exclamation: partial - not triggered in all cases)
  * [ ] timeout
  * [ ] error
@@ -173,8 +173,8 @@ Existing Tabris.js API Support
  * [x] "animationend" (widget, options)
  * [x] "animationstart" (widget, options)
  * [x] "longpress" (widget, gesture)
- * [x] "pan" (widget, gesture) ( :exclamation: partial)
- * [x] "pan:{direction}" (widget, gesture) ( :exclamation: partial)
+ * [x] "pan" (widget, gesture) ( :exclamation: partial - missing event parameters)
+ * [x] "pan:{direction}" (widget, gesture) ( :exclamation: partial - missing event parameters)
  * [x] "resize" (widget, bounds, options)
  * [x] "swipe:{direction}" (widget, gesture)
  * [x] "tap" (widget, gesture)
@@ -323,8 +323,8 @@ Existing Tabris.js API Support
  * [x] Creation
 
 ### Properties
- * [x] image (:exclamation: partial)
- * [x] scaleMode (:exclamation: partial)
+ * [x] image (:exclamation: partial - width/height/scale propertis do not behave exactly the same as in iOS/Android)
+ * [x] scaleMode 
 
 ## Picker
  * [x] Creation
@@ -449,7 +449,7 @@ Existing Tabris.js API Support
 
 ### Properties
  * [x] alignment
- * [x] markupEnabled ( :exclamation: partion)
+ * [x] markupEnabled ( :exclamation: partial - currently supports only &lt;b&gt;)
  * [ ] maxLines
  * [x] text
 
