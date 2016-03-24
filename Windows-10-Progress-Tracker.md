@@ -4,6 +4,9 @@ The [first part](#windows-only-api) documents experimental API not available on 
 
 The [second part](#existing-tabrisjs-api-support) documents which established Tabris.js is already supported by the Windows 10 client. 
 
+Current Windows-App Version: 0.1.0
+Current Tabris.js Version: 1.7.0
+
 Windows-only API
 ================
 # Widget
@@ -45,9 +48,9 @@ Existing Tabris.js API Support
  * [ ] reload()
 
 ### Events
- * [ ] "backnavigation" (app, options)
- * [ ] "pause" (app)
- * [ ] "resume" (app)
+ * [ ] "backnavigation"
+ * [ ] "pause"
+ * [ ] "resume"
 
 ## tabris.device
  * [x] Creation
@@ -101,26 +104,43 @@ Existing Tabris.js API Support
 
 ## XMLHttpRequest
 
+### Methos
+ * [x] open(method, url, async, username, password)
+ * [x] send(data)
+ * [ ] abort
+
 ### Properties
- * [ ] 
+ * [x] readyState
+ * [ ] timeout
+ * [x] response
+ * [x] responseText
+ * [x] status
+ * [x] statusText
+ * [x] withCredentials
 
 ### Events
- * [x] readystatechange (:exclamation: partial)
+ * [x] readystatechange (:exclamation: partial - not triggered in all cases)
  * [x] load
  * [x] loadend
  * [x] progress (:exclamation: partial)
- * [x] abort (:exclamation: partial)
+ * [x] abort (:exclamation: partial - not triggered in all cases)
  * [ ] timeout
  * [ ] error
 
 ## localStorage
+
+### Methods
+ * [x] setItem(key, value) (:exclamation: partial - store size is limited 64K total)
+ * [x] getItem(key)
+ * [x] removeItem
+ * [x] clear
 
 # Widgets
 
 ## Widget 
 
 ### Methods
- * [x] animate(properties, options) (:exclamation: partial)
+ * [x] animate(properties, options) (:exclamation: partial - some options not supported)
  * [x] appendTo(parent)
  * [x] dispose()
 
@@ -146,7 +166,7 @@ Existing Tabris.js API Support
  * [x] textColor
    * [x] set
    * [ ] get
- * [x] visible (:exclamation: partial)
+ * [x] visible
 
 ### Events
  * [x] "animationend" (widget, options)
@@ -268,7 +288,7 @@ Existing Tabris.js API Support
  * [x] Creation
 
 ### Methods
- * [x] insert(items)
+ * [ ] insert(items)
  * [ ] insert(items, index)
  * [ ] refresh()
  * [ ] refresh(index)
@@ -277,7 +297,7 @@ Existing Tabris.js API Support
  * [ ] reveal(index)
 
 ### Properties
- * [ ] cellType
+ * [x] cellType
  * [x] initializeCell
  * [x] itemHeight
  * [x] items
@@ -287,7 +307,7 @@ Existing Tabris.js API Support
 
 ### Events
  * [ ] "refresh" (widget)
- * [ ] "select" (widget, item, options)
+ * [x] "select" (widget, item, options)
 
 ## Composite
  * [x] Creation
