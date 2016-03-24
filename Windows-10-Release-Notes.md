@@ -14,7 +14,9 @@ The developer client for windows is mostly identical [to those on iOS/Anroid](ht
 You can point the developer app to an URL that provides a working tabris.js app. In case you try this feature, be aware of the following.
  * Not all tabris.js features are yet supported in windows. Take a look at the [[Progress Tracker|Windows-10-Progress-Tracker]].
  * Errors may occur. In many cases this is to be expected due to missing API support, but if you encounter a situation that crashes the entire app, please consider reporting it on the github issue tracker [if no matching issue exists yet](https://github.com/eclipsesource/tabris-js/labels/windows).
- * *Use the latest nightly build of tabris.js*. In your projects `package.json` replace `tabris: "<version>"` with `tabris: "https://tabrisjs.com/downloads/nightly/tabris.tgz"`.
+ * *Use the latest nightly build of tabris.js*. In your projects `package.json` replace 
+   * `tabris: "<version>"` with 
+   * `tabris: "https://tabrisjs.com/downloads/nightly/tabris.tgz"`.
 
 ## Release notes
 
