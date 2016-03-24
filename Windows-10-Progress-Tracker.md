@@ -2,7 +2,7 @@ This document tracks the progress of the Windows 10 Tabris.js client development
 
 The [first part](#windows-only-api) documents experimental API not available on the other clients. These are subject to change until the client is out of alpha development.
 
-The [second part](#existing-tabris-js-api-support) documents which established Tabris.js is already supported by the Windows 10 client. 
+The [second part](#existing-tabrisjs-api-support) documents which established Tabris.js is already supported by the Windows 10 client. 
 
 Windows-only API
 ================
