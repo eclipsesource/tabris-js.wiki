@@ -167,6 +167,7 @@ Existing Tabris.js API Support
    * [x] set
    * [ ] get
  * [x] visible
+ * [ ] cornerRadius 
 
 ### Events
  * [x] "animationend" (widget, options)
@@ -187,9 +188,11 @@ Existing Tabris.js API Support
 
 ### Properties
  * [x] activePage
- * [ ] background
+ * [x] background
  * [ ] textColor
  * [ ] toolbarVisible
+ * [ ] displayMode 
+ * [ ] statusBarTheme
 
 ### Events
  * [x] "change:activePage" (ui, page, options)
