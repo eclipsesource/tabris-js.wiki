@@ -1,1 +1,23 @@
-The Windows 10 (Universal Windows App) client for Tabris.js is currently under development. Until it is on-par with the Android and iOS clients this document will provide a temporary home for release notes and documentation. You may also want to visit the [[Progress Tracker|Windows-10-Progress-Tracker]] page or view [open issues](https://github.com/eclipsesource/tabris-js/labels/windows) related to windows support.
+The Windows 10 (Universal Windows App) client for Tabris.js is currently in alpha development. Until it is on-par with the Android and iOS clients this document will provide a temporary home for release notes and documentation. You may also want to visit the [[Progress Tracker|Windows-10-Progress-Tracker]] page or view [open issues](https://github.com/eclipsesource/tabris-js/labels/windows) related to windows support.
+
+## General notes 
+### The Developer Client
+
+The developer client for windows is mostly identical [to those on iOS/Anroid](https://tabrisjs.com/documentation/latest/getting-started), with some minor differences:
+ * No log-in required
+ * No integration with tabrisjs.com
+ * Only includes examples that are at least partially working in windows.
+ * In addition to the edge-swipe gesture on touchscreen devices, the develoepr console can also be opened by pressing F12 (assuming a hardware keyboard is found) or by clicking on the small expand icon in the title bar (when running in desktop mode).
+ * The developer console can be pinned, in which case it is permanantly visible and increases in size to half the screen.
+
+### Running your own apps
+You can point the developer app to an URL that provides a working tabris.js app. In case you try this feature, be aware of the following.
+ * Not all tabris.js features are yet supported in windows. Take a look at the [[Progress Tracker|Windows-10-Progress-Tracker]].
+ * Errors may occur. In many cases this is to be expected due to missing API support, but if you encounter a situation that crashes the entire app, please consider reporting it on the github issue tracker [if no matching issue exists yet](https://github.com/eclipsesource/tabris-js/labels/windows).
+ * *Use the latest nightly build of tabris.js*. In your projects `package.json` replace `tabris: "<version>" with `tabris: "https://tabrisjs.com/downloads/nightly/tabris.tgz"`.
+
+## Release notes
+
+### Version 0.1
+* Initial Release
+* Build on Tabris.js 1.7.0
