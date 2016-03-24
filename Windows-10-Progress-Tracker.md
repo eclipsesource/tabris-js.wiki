@@ -1,11 +1,11 @@
 This document tracks the progress of the Windows 10 Tabris.js client development. 
 
+* Current Windows-App Version: 0.1.0
+* Current Tabris.js Version: 1.7.0
+
 The [first part](#windows-only-api) documents experimental API not available on the other clients. These are subject to change until the client is out of alpha development.
 
 The [second part](#existing-tabrisjs-api-support) documents which established Tabris.js is already supported by the Windows 10 client. 
-
-Current Windows-App Version: 0.1.0
-Current Tabris.js Version: 1.7.0
 
 Windows-only API
 ================
