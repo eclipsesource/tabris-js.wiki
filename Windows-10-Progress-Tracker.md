@@ -1,0 +1,434 @@
+Windows-only API
+================
+# Widget
+## Properties
+### win_theme 
+Allowed values are "light", "dark" and "default". 
+Initial value is "default".
+When set to default the theme is inherited from the parent, or in case of `tabris.ui` (which is the root element) from the OS settings. 
+
+
+
+
+Existing Tabris.js API Support
+==============================
+# General
+
+## tabris.app
+ * [x] Creation
+
+### Methods
+ * [ ] installPatch(url, callback)
+ * [ ] reload()
+
+### Events
+ * [ ] "backnavigation" (app, options)
+ * [ ] "pause" (app)
+ * [ ] "resume" (app)
+
+## tabris.device
+ * [x] Creation
+
+### Properties
+ * [ ] language
+ * [ ] model
+ * [ ] orientation
+ * [x] platform
+ * [ ] scaleFactor
+ * [ ] screenHeight
+ * [ ] screenWidth
+ * [x] version
+
+### Events
+ * [ ] "change:orientation" (device, orientation, options)
+
+## Page
+ * [x] Creation
+
+### Methods
+ * [x] close()
+ * [x] open()
+
+### Properties
+ * [ ] image
+ * [x] title
+ * [x] topLevel
+
+### Events
+ * [x] "appear" (widget)
+ * [x] "disappear" (widget)
+
+## Drawer
+ * [x] Creation
+
+### Methods
+ * [x] close()
+ * [x] open()
+
+## window
+
+### Methods
+ * [x] clearInterval(id)
+ * [x] clearTimeout(id)
+ * [x] setInterval(callback, delay)
+ * [x] setInterval(callback, delay, param*)
+ * [x] setTimeout(callback)
+ * [x] setTimeout(callback, delay)
+ * [x] setTimeout(callback, delay, param*)
+
+## XMLHttpRequest
+
+### Properties
+ * [ ] 
+
+### Events
+ * [x] readystatechange (:exclamation: partial)
+ * [x] load
+ * [x] loadend
+ * [x] progress (:exclamation: partial)
+ * [x] abort (:exclamation: partial)
+ * [ ] timeout
+ * [ ] error
+
+## localStorage
+
+# Widgets
+
+## Widget 
+
+### Methods
+ * [x] animate(properties, options) (:exclamation: partial)
+ * [x] appendTo(parent)
+ * [x] dispose()
+
+### Properties
+ * [ ] background 
+   * [x] set
+   * [ ] get
+ * [ ] backgroundImage
+ * [ ] bounds
+   * [ ] set
+   * [x] get
+ * [x] enabled
+ * [ ] font
+ * [ ] highlightOnTouch
+ * [x] layoutData (absolute left/right)
+ * [x] layoutData (width/height)
+ * [x] layoutData (absolute top/bottom)
+ * [x] layoutData (relative left/right/top/bottom)
+ * [x] layoutData (percentage left/right/top/bottom)
+ * [x] layoutData (centerX/centerY)
+ * [ ] layoutData (baseline)
+ * [x] opacity
+ * [x] textColor
+   * [x] set
+   * [ ] get
+ * [x] visible (:exclamation: partial)
+
+### Events
+ * [x] "animationend" (widget, options)
+ * [x] "animationstart" (widget, options)
+ * [x] "longpress" (widget, gesture)
+ * [x] "pan" (widget, gesture) ( :exclamation: partial)
+ * [x] "pan:{direction}" (widget, gesture) ( :exclamation: partial)
+ * [x] "resize" (widget, bounds, options)
+ * [x] "swipe:{direction}" (widget, gesture)
+ * [x] "tap" (widget, gesture)
+ * [ ] "touchcancel" (widget, gesture)
+ * [ ] "touchend" (widget, gesture)
+ * [ ] "touchmove" (widget, gesture)
+ * [ ] "touchstart" (widget, gesture)
+
+## tabris.ui
+ * [x] Creation
+
+### Properties
+ * [x] activePage
+ * [ ] background
+ * [ ] textColor
+ * [ ] toolbarVisible
+
+### Events
+ * [x] "change:activePage" (ui, page, options)
+
+## ActivityIndicator
+ * [x] Creation
+
+## Action
+ * [ ] Creation
+
+### Properties
+ * [ ] image
+ * [ ] placementPriority
+ * [ ] title
+
+### Events
+ * [ ] "select" (widget)
+
+## Button
+ * [x] Creation
+
+### Properties
+ * [ ] alignment
+ * [ ] image
+ * [x] text
+
+### Events
+ * [x] "select" (widget)
+
+## Canvas
+ * [ ] Creation
+
+### Methods
+ * [ ] getContext(contextType, width, height)
+
+## CanvasContext
+ * [ ] Creation
+
+### Properties
+* [ ] lineWidth
+* [ ] lineCap
+* [ ] lineJoin
+* [ ] fillStyle
+* [ ] strokeStyle
+* [ ] textAlign
+* [ ] textBaseline
+
+### Methods
+* [ ] save
+* [ ] restore
+* [ ] beginPath
+* [ ] closePath
+* [ ] lineTo
+* [ ] moveTo
+* [ ] bezierCurveTo
+* [ ] quadraticCurveTo
+* [ ] rect
+* [ ] arc
+* [ ] scale
+* [ ] rotate
+* [ ] translate
+* [ ] transform
+* [ ] setTransform
+* [ ] clearRect
+* [ ] fillRect
+* [ ] strokeRect
+* [ ] fillText
+* [ ] strokeText
+* [ ] fill
+* [ ] stroke
+* [ ] measureText
+
+## Cell
+ * [x] Creation
+
+### Properties
+ * [x] item
+ * [x] itemIndex
+
+### Events
+ * [x] "change:item" (widget, item, options)
+ * [x] "change:itemIndex" (widget, itemIndex, options)
+
+## CheckBox
+ * [x] Creation
+
+### Properties
+ * [x] selection
+ * [x] text
+
+### Events
+ * [x] "change:selection" (widget, selection, options)
+ * [x] "select" (widget, selection, options)
+
+## CollectionView
+ * [x] Creation
+
+### Methods
+ * [x] insert(items)
+ * [ ] insert(items, index)
+ * [ ] refresh()
+ * [ ] refresh(index)
+ * [ ] remove(index)
+ * [ ] remove(index, count)
+ * [ ] reveal(index)
+
+### Properties
+ * [ ] cellType
+ * [x] initializeCell
+ * [x] itemHeight
+ * [x] items
+ * [ ] refreshEnabled
+ * [ ] refreshIndicator
+ * [ ] refreshMessage
+
+### Events
+ * [ ] "refresh" (widget)
+ * [ ] "select" (widget, item, options)
+
+## Composite
+ * [x] Creation
+
+### Methods
+ * [x] append(child, child*)
+ * [x] append(collection)
+
+## ImageView
+ * [x] Creation
+
+### Properties
+ * [x] image (:exclamation: partial)
+ * [x] scaleMode (:exclamation: partial)
+
+## Picker
+ * [x] Creation
+
+### Properties
+ * [x] items
+ * [x] selection
+ * [x] selectionIndex
+
+### Events
+ * [x] "change:selection" (widget, selection, options)
+ * [x] "change:selectionIndex" (widget, selectionIndex, options)
+ * [x] "select" (widget, selection, options)
+
+## ProgressBar
+ * [x] Creation
+
+### Properties
+ * [x] maximum
+ * [x] minimum
+ * [x] selection
+ * [x] state
+
+## RadioButton
+ * [ ] Creation
+
+### Properties
+ * [ ] selection
+ * [ ] text
+
+### Events
+ * [ ] "change:selection" (widget, selection, options)
+ * [ ] "select" (widget, selection, options)
+
+## ScrollView
+ * [x] Creation
+
+### Properties
+ * [x] direction
+
+### Events
+ * [ ] "scroll" (widget, offset)
+
+## SearchAction
+ * [ ] Creation
+
+### Properties
+ * [ ] message
+ * [ ] proposals
+ * [ ] text
+
+### Events
+ * [ ] "accept" (widget, text, options)
+ * [ ] "input" (widget, text, options)
+
+## Slider
+ * [ ] Creation
+
+### Properties
+ * [ ] maximum
+ * [ ] minimum
+ * [ ] selection
+
+### Events
+ * [ ] "change:selection" (widget, selection, options)
+ * [ ] "select" (widget, selection, options)
+
+## Switch
+
+### Properties
+ * [ ] selection
+
+### Events
+ * [ ] "change:selection" (widget, selection, options)
+ * [ ] "select" (widget, selection, options)
+
+## Tab
+ * [x] Creation
+
+### Properties
+ * [ ] badge
+ * [ ] image
+ * [x] title
+
+## TabFolder
+ * [x] Creation
+
+### Methods
+ * [x] append(child, child*)
+
+### Properties
+ * [ ] paging
+ * [x] selection
+ * [ ] tabBarLocation
+
+### Events
+ * [ ] "change:selection" (widget, selection, options)
+ * [ ] "select" (widget, selection, options)
+
+## TextInput
+ * [x] Creation
+
+### Properties
+ * [ ] alignment
+ * [ ] autoCapitalize
+ * [ ] autoCorrect
+ * [ ] editable
+ * [ ] keyboard
+ * [x] message
+ * [x] text
+ * [ ] type
+
+### Events
+ * [x] "accept" (widget, text, options)
+ * [x] "blur" (widget)
+ * [x] "change:text" (widget, text, options)
+ * [x] "focus" (widget)
+ * [x] "input" (widget, text, options)
+
+## TextView
+ * [x] Creation
+
+### Properties
+ * [x] alignment
+ * [x] markupEnabled ( :exclamation: partion)
+ * [ ] maxLines
+ * [x] text
+
+## ToggleButton
+ * [ ] Creation
+
+### Properties
+ * [ ] alignment
+ * [ ] image
+ * [ ] selection
+ * [ ] text
+
+### Events
+ * [ ] "change:selection" (widget, selection, options)
+ * [ ] "select" (widget, selection, options)
+
+## Video
+ * [ ] Creation
+
+### Properties
+ * [ ] url
+
+## WebView
+ * [x] Creation
+
+### Properties
+ * [x] html
+ * [x] url
