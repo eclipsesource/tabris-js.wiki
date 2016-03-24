@@ -1,0 +1,1 @@
+For Tabris.js documentation visit https://tabrisjs.com/documentation/latest/.
