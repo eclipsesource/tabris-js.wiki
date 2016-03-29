@@ -6,8 +6,8 @@ The Windows 10 (Universal Windows App) client for Tabris.js is currently in alph
 The developer client for windows is mostly identical [to those on iOS/Android](https://tabrisjs.com/documentation/latest/getting-started), with some minor differences:
  * No log-in required
  * No integration with tabrisjs.com
- * Only includes examples that are at least partially working in windows.
- * In addition to the edge-swipe gesture on touchscreen devices, the developer console can also be opened by pressing F12 (assuming a hardware keyboard is found) or by clicking on the small expand icon in the title bar (when running in desktop mode).
+ * Only includes examples that are at least partially working on windows.
+ * In addition to the edge-swipe gesture on windows mobile devices, the developer console can also be opened by pressing F12 (assuming a hardware keyboard is present) or by clicking on the small expand icon in the title bar (when running in desktop mode).
  * The developer console can be pinned, in which case it is permanently visible and increases in size to half the screen.
 
 ### Running your own apps
