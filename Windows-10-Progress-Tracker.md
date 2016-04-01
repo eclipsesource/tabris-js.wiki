@@ -13,6 +13,8 @@ Windows-only API
 ================
 This section documents implemented experimental API not available on the other clients. These are subject to change until the client is out of alpha development.
 
+[Back to TOC](#table-of-contents)
+
 # Widget
 ## Properties
 
@@ -43,6 +45,8 @@ The background color of the button that opens the drawer.
 Existing Tabris.js API Support
 ==============================
 This documents which established Tabris.js is already supported by the Windows 10 client. 
+
+[Back to TOC](#table-of-contents)
 
 # Non-Widget
 
@@ -487,6 +491,8 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 Other Features
 ==============
+[Back to TOC](#table-of-contents)
+
  * [x] Cordova Plug-In support (:exclamation: partial - most don't work)
  * [ ] Loading cordova.js from local file system when in remote mode
  * [x] Cordova build integration (:exclamation: partial - currently requires full sources)
