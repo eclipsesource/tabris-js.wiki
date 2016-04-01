@@ -3,12 +3,16 @@ This document tracks the progress of the Windows 10 Tabris.js client development
 * Current Windows-App Version: 0.1.0
 * Current Tabris.js Version: 1.7.0
 
-The [first part](#windows-only-api) documents experimental API not available on the other clients. These are subject to change until the client is out of alpha development.
-
-The [second part](#existing-tabrisjs-api-support) documents which established Tabris.js is already supported by the Windows 10 client. 
+Table of Contents
+=================
+ * [Windows-only API](#windows-only-api)
+ * [Existing Tabris.js API Support](#existing-tabrisjs-api-support)
+ * [Other Features](#other-features)
 
 Windows-only API
 ================
+This section documents implemented experimental API not available on the other clients. These are subject to change until the client is out of alpha development.
+
 # Widget
 ## Properties
 
@@ -38,7 +42,9 @@ The background color of the button that opens the drawer.
 
 Existing Tabris.js API Support
 ==============================
-# General
+This documents which established Tabris.js is already supported by the Windows 10 client. 
+
+# Non-Widget
 
 ## tabris.app
  * [x] Creation
@@ -478,3 +484,17 @@ Existing Tabris.js API Support
 ### Properties
  * [x] html
  * [x] url
+
+Other Features
+==============
+ * [x] Cordova Plug-In support (:exclamation: partial - most don't work)
+ * [ ] Loading cordova.js from local file system when in remote mode
+ * [x] Cordova build integration (:exclamation: partial - currently requires full sources)
+ * [ ] Splash Screen Configuration (via Cordova)
+ * [ ] Store/Start-Screen Tile Configuration (via Cordova)
+ * [ ] Config.xml "content" preference support
+ * [ ] Config.xml "EnableDeveloperConsole" preference support
+ * [ ] Config.xml "UseStrictSSL" preference support
+ * [ ] Continues Integration
+ * [ ] Local Build Download
+ * [ ] Developer App Tabris Connect integration
