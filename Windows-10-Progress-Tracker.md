@@ -42,6 +42,18 @@ The value "overlay" matches the android/iOs behavior. With "compactOverlay" the 
 ### win_buttonBackground
 The background color of the button that opens the drawer.
 
+# Action
+## Properties
+### win_symbol
+// TODO
+
+# App
+## Properties
+### win_theme
+// TODO
+
+
+
 Existing Tabris.js API Support
 ==============================
 This documents which established Tabris.js is already supported by the Windows 10 client. 
