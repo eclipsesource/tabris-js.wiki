@@ -1,5 +1,7 @@
 The Windows 10 (Universal Windows App) client for Tabris.js is currently in alpha development. Until it is on-par with the Android and iOS clients this document will provide a temporary home for release notes and documentation. You may also want to visit the [[Progress Tracker|Windows-10-Progress-Tracker]] page or view [open issues](https://github.com/eclipsesource/tabris-js/labels/windows) related to windows support.
 
+A "Technical Preview" version can be downloaded [from the windows store](https://www.microsoft.com/en-us/store/apps/tabrisjs/9nblggh4m014).
+
 ## General notes 
 ### The Developer Client
 
