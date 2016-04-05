@@ -223,15 +223,15 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] Creation
 
 ## Action
- * [ ] Creation
+ * [x] Creation
 
 ### Properties
- * [ ] image
+ * [x] image
  * [ ] placementPriority
- * [ ] title
+ * [x] title
 
 ### Events
- * [ ] "select" (widget)
+ * [x] "select" (widget)
 
 ## Button
  * [x] Creation
