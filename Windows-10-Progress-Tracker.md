@@ -175,21 +175,22 @@ This documents which established Tabris.js is already supported by the Windows 1
    * [ ] set
    * [x] get
  * [x] enabled
- * [ ] font
- * [ ] highlightOnTouch
+ * [x] font
+ * [x] highlightOnTouch
  * [x] layoutData (absolute left/right)
  * [x] layoutData (width/height)
  * [x] layoutData (absolute top/bottom)
  * [x] layoutData (relative left/right/top/bottom)
  * [x] layoutData (percentage left/right/top/bottom)
  * [x] layoutData (centerX/centerY)
- * [ ] layoutData (baseline)
+ * [x] layoutData (baseline)  (:exclamation: partial - only align widget bottom)
  * [x] opacity
  * [x] textColor
    * [x] set
    * [ ] get
  * [x] visible
  * [ ] cornerRadius 
+ * [ ] elevation
 
 ### Events
  * [x] "animationend" (widget, options)
@@ -424,7 +425,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [ ] "select" (widget, selection, options)
 
 ## Tab
- * [x] Creation
+ * [x] Creation (:exclamation: partial - no styling/colors supported)
 
 ### Properties
  * [ ] badge
@@ -500,6 +501,10 @@ This documents which established Tabris.js is already supported by the Windows 1
 ### Properties
  * [x] html
  * [x] url
+
+### Events
+ * [ ] "load" (widget)
+ * [ ] "navigate" (widget, event)
 
 Other Features
 ==============
