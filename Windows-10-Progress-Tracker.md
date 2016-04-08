@@ -128,7 +128,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 ### Methos
  * [x] open(method, url, async, username, password)
- * [x] send(data)
+ * [x] send(data) (:exclamation: partial - local file loading not supported)
  * [ ] abort
 
 ### Properties
