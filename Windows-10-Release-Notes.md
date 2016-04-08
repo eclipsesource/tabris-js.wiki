@@ -32,4 +32,4 @@ You can point the developer app to an URL that provides a working Tabris.js app.
 * Released on March 24, 2016
 * Initial Release
 * Build on Tabris.js 1.7.0
-* Progress: [x] - 134 / [ ] - 136 / partial - 13
+* Progress: [x] - 131 / [ ] - 139 / partial - 13
