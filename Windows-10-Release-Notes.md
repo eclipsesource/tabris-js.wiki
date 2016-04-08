@@ -24,12 +24,14 @@ You can point the developer app to an URL that provides a working Tabris.js app.
 
 ### Version 0.2
 * Released on April 5, 2016
+* Build on Tabris.js 1.7.0
 * Fixed images not appearing, see [https://github.com/eclipsesource/tabris-js/issues/817](Issue 817)
 * Basic support for `tabris.Action` (no sorting or responsive layouting)
-* Build on Tabris.js 1.7.0
+* Progress: [x] - 135 / [ ] - 136 / partial - 16
 
 ### Version 0.1
 * Released on March 24, 2016
 * Initial Release
 * Build on Tabris.js 1.7.0
-* Progress: [x] - 131 / [ ] - 139 / partial - 13
+* Progress: [x] - 131 / [ ] - 140 / partial - 15
+
