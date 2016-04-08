@@ -176,7 +176,7 @@ This documents which established Tabris.js is already supported by the Windows 1
    * [x] get
  * [x] enabled
  * [x] font
- * [x] highlightOnTouch
+ * [x] highlightOnTouch (:exclamation: partial - [not working on imageView anymore](https://github.com/eclipsesource/tabris-js/issues/817))
  * [x] layoutData (absolute left/right)
  * [x] layoutData (width/height)
  * [x] layoutData (absolute top/bottom)
