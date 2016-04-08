@@ -515,4 +515,6 @@ Other Features
  * [ ] Config.xml "UseStrictSSL" preference support
  * [ ] Continues Integration
  * [ ] Local Build Download
+ * [ ] Build Service
  * [ ] Developer App Tabris Connect integration
+ * [ ] Share/Copy Console Log
