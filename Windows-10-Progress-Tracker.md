@@ -523,3 +523,4 @@ Other Features
  * [ ] Build Service
  * [ ] Developer App Tabris Connect integration
  * [ ] Share/Copy Console Log
+ * [ ] Array Buffer Support
