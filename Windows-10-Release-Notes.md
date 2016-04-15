@@ -25,7 +25,7 @@ You can point the developer app to an URL that provides a working Tabris.js app.
 ### Version 0.2
 * Released on April 5, 2016
 * Build on Tabris.js 1.7.0
-* Fixed images not appearing, see [https://github.com/eclipsesource/tabris-js/issues/817](Issue 817)
+* Fixed images not appearing, see [Issue 817](https://github.com/eclipsesource/tabris-js/issues/817)
 * Basic support for `tabris.Action` (no sorting or responsive layouting)
 * Progress: [x] - 135 / [ ] - 137 / partial - 16
 
