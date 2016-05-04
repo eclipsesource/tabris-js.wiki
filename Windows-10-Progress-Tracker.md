@@ -95,17 +95,17 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] Creation
 
 ### Properties
- * [ ] language
- * [ ] model
- * [ ] orientation
+ * [x] language
+ * [x] model
+ * [x] orientation
  * [x] platform
- * [ ] scaleFactor
- * [ ] screenHeight
- * [ ] screenWidth
+ * [x] scaleFactor
+ * [x] screenHeight
+ * [x] screenWidth
  * [x] version
 
 ### Events
- * [ ] "change:orientation" (device, orientation, options)
+ * [x] "change:orientation" (device, orientation, options)
 
 ## Page
  * [x] Creation
@@ -193,7 +193,7 @@ This documents which established Tabris.js is already supported by the Windows 1
    * [x] get
  * [x] enabled
  * [x] font
- * [x] highlightOnTouch (:exclamation: partial - [not working on imageView anymore](https://github.com/eclipsesource/tabris-js/issues/817))
+ * [x] highlightOnTouch 
  * [x] layoutData (absolute left/right)
  * [x] layoutData (width/height)
  * [x] layoutData (absolute top/bottom)
@@ -245,7 +245,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 ### Properties
  * [x] image
- * [ ] placementPriority
+ * [x] placementPriority
  * [x] title
 
 ### Events
