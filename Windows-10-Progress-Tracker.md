@@ -19,33 +19,48 @@ This section documents implemented experimental API not available on the other c
 ## Properties
 
 ### win_theme 
-Allowed values are "light", "dark" and "default". 
-Initial value is "default".
+Allowed values are `"light"`, `"dark"` and `"default"`. 
+Initial value is `"default"`.
 When set to default the theme is inherited from the parent, or in case of `tabris.ui` (which is the root element) from the OS settings. 
 
 # tabris.ui
 ## Properties
 
 ### win_toolbarTheme
-Allowed values are "light", "dark" and "default". 
-Initial value is "default".
+Allowed values are `"light"`, `"dark"` and `"default"`. 
+Initial value is `"default"`.
 Same as above, but since the toolbar is not a separate widget in the tabris API, an additional property is required.
+
+# tabris.device
+## Properties
+
+### keyboardPresent 
+Readonly.
+Possible values are `true` and `false`
+Returns `true` if a hardware keyboard is present. The developer may choose to handle some user input differently in that case.
+
+### primaryInput
+Readonly.
+Possible values are `touch` and `mouse`.
+Returns `"touch"` on phones and in Windows 10 (PC) tablet mode, otherwise `"mouse"`. The value may change at runtime.
 
 # Drawer
 ## Properties
 
 ### win_DisplayMode
-Allowed values are "overlay", "compactOverlay". 
-Initial value is "overlay".
-The value "overlay" matches the android/iOs behavior. With "compactOverlay" the the drawer never completely closes but stays partially visible (currently 48px). More modes could be supported in the future.
+Allowed values are `"overlay"`, `"compactOverlay"`. 
+Initial value is `"overlay"`.
+The value `"overlay"` matches the android/iOs behavior. With `"compactOverlay"` the the drawer never completely closes but stays partially visible (currently 48px). More modes could be supported in the future.
 
 ### win_buttonBackground
-The background color of the button that opens the drawer.
+Allows any color value.
+Sets the background color of the button that opens the drawer.
 
 # Action
 ## Properties
 ### win_symbol
-// TODO
+Allows any string.
+This property allows to override the `Action` image with an MDL2 (the "metro" icon font) symbol. When the string is not the [name of an MDL2 symbol](https://msdn.microsoft.com/en-us/library/windows/apps/windows.ui.xaml.controls.symbol.aspx) (starting with an upper case), the image set on the action is displayed instead. Other platforms ignore the property and always show the image. 
 
 # App
 ## Properties
