@@ -22,6 +22,16 @@ You can point the developer app to an URL that provides a working Tabris.js app.
 
 ## Release notes
 
+### Version 0.3
+* Released on May 5, 2016
+* Build on Tabris.js 1.7.0
+* Automatic responsive layout for Actions 
+* Support `Action` property `placementPriority`
+* Support windows-only `Action` property `win_symbol`
+* Full support for `tabris.device`, including windows-only properties `win_keyboardPresent` and `win_primaryInput`
+* Fixed `background`/`highlightOnTouch` properties on `ImageView`
+* Fixed memory-leak when (re-)starting Tabris.js apps from the launcher
+
 ### Version 0.2
 * Released on April 5, 2016
 * Build on Tabris.js 1.7.0
