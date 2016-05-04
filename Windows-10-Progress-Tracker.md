@@ -41,7 +41,7 @@ Returns `true` if a hardware keyboard is present. The developer may choose to ha
 
 ### primaryInput
 Readonly.
-Possible values are `touch` and `mouse`.
+Possible values are `"touch"` and `"mouse"`.
 Returns `"touch"` on phones and in Windows 10 (PC) tablet mode, otherwise `"mouse"`. The value may change at runtime.
 
 # Drawer
