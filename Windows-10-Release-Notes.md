@@ -31,6 +31,7 @@ You can point the developer app to an URL that provides a working Tabris.js app.
 * Full support for `tabris.device`, including windows-only properties `win_keyboardPresent` and `win_primaryInput`
 * Fixed `background`/`highlightOnTouch` properties on `ImageView`
 * Fixed memory-leak when (re-)starting Tabris.js apps from the launcher
+* Progress: [x] - 143 / [ ] - 129 / partial - 14
 
 ### Version 0.2
 * Released on April 5, 2016
