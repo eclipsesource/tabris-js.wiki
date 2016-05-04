@@ -1,6 +1,6 @@
 This document tracks the progress of the Windows 10 Tabris.js client development. 
 
-* Current Windows-App Version: 0.2.0
+* Current Windows-App Version: 0.3.0
 * Current Tabris.js Version: 1.7.0
 
 Table of Contents
