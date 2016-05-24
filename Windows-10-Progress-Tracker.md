@@ -536,8 +536,8 @@ Other Features
  * [x] Cordova Plug-In support (:exclamation: partial - most don't work)
  * [ ] Loading cordova.js from local file system when in remote mode
  * [x] Cordova build integration (:exclamation: partial - currently requires full sources)
- * [ ] Splash Screen Configuration (via Cordova)
- * [ ] Store/Start-Screen Tile Configuration (via Cordova)
+ * [x] Splash Screen Configuration (via Cordova)
+ * [x] Store/Start-Screen Tile Configuration (via Cordova)
  * [ ] Config.xml "content" preference support
  * [ ] Config.xml "EnableDeveloperConsole" preference support
  * [ ] Config.xml "UseStrictSSL" preference support
