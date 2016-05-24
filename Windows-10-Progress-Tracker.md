@@ -366,6 +366,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 ### Properties
  * [x] image (:exclamation: partial - width/height/scale propertis do not behave exactly the same as in iOS/Android)
  * [x] scaleMode 
+ * [ ] tintColor
 
 ### Events
  * [ ] load
@@ -377,7 +378,6 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] items
  * [x] selection
  * [x] selectionIndex
- * [ ] tintColor
 
 ### Events
  * [x] "change:selection" (widget, selection, options)
