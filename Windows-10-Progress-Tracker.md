@@ -497,7 +497,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] markupEnabled ( :exclamation: partial - currently supports only &lt;b&gt;)
  * [ ] maxLines
  * [x] text
- * [x] lineSpacing
+ * [ ] lineSpacing
 
 ## ToggleButton
  * [ ] Creation
