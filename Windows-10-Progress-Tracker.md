@@ -1,7 +1,7 @@
 This document tracks the progress of the Windows 10 Tabris.js client development. 
 
 * Current Windows-App Version: 0.3.0
-* Current Tabris.js Version: 1.7.0
+* Current Tabris.js Version: 1.8.0
 
 Table of Contents
 =================
@@ -347,6 +347,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [ ] refreshEnabled
  * [ ] refreshIndicator
  * [ ] refreshMessage
+ * [ ] columnCount
 
 ### Events
  * [ ] "refresh" (widget)
@@ -366,6 +367,9 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] image (:exclamation: partial - width/height/scale propertis do not behave exactly the same as in iOS/Android)
  * [x] scaleMode 
 
+### Events
+ * [ ] load
+
 ## Picker
  * [x] Creation
 
@@ -373,6 +377,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] items
  * [x] selection
  * [x] selectionIndex
+ * [ ] tintColor
 
 ### Events
  * [x] "change:selection" (widget, selection, options)
@@ -492,6 +497,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] markupEnabled ( :exclamation: partial - currently supports only &lt;b&gt;)
  * [ ] maxLines
  * [x] text
+ * [x] lineSpacing
 
 ## ToggleButton
  * [ ] Creation
