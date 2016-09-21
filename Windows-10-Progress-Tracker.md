@@ -263,46 +263,46 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] "select" (widget)
 
 ## Canvas
- * [ ] Creation
+ * [x] Creation
 
 ### Methods
- * [ ] getContext(contextType, width, height)
+ * [x] getContext(contextType, width, height)
 
 ## CanvasContext
- * [ ] Creation
+ * [x] Creation
 
 ### Properties
-* [ ] lineWidth
-* [ ] lineCap
-* [ ] lineJoin
-* [ ] fillStyle
-* [ ] strokeStyle
-* [ ] textAlign
-* [ ] textBaseline
+* [x] lineWidth
+* [x] lineCap
+* [x] lineJoin
+* [x] fillStyle
+* [x] strokeStyle
+* [x] textAlign
+* [x] textBaseline
 
 ### Methods
-* [ ] save
-* [ ] restore
-* [ ] beginPath
-* [ ] closePath
-* [ ] lineTo
-* [ ] moveTo
-* [ ] bezierCurveTo
-* [ ] quadraticCurveTo
-* [ ] rect
-* [ ] arc
-* [ ] scale
-* [ ] rotate
-* [ ] translate
-* [ ] transform
-* [ ] setTransform
-* [ ] clearRect
-* [ ] fillRect
-* [ ] strokeRect
-* [ ] fillText
-* [ ] strokeText
-* [ ] fill
-* [ ] stroke
+* [x] save
+* [x] restore
+* [x] beginPath
+* [x] closePath
+* [x] lineTo
+* [x] moveTo
+* [x] bezierCurveTo
+* [x] quadraticCurveTo
+* [x] rect
+* [x] arc
+* [x] scale
+* [x] rotate
+* [x] translate
+* [x] transform
+* [x] setTransform
+* [x] clearRect
+* [x] fillRect
+* [x] strokeRect
+* [x] fillText
+* [x] strokeText
+* [x] fill
+* [x] stroke
 * [ ] measureText
 
 ## Cell
