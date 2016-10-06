@@ -64,13 +64,6 @@ Allows any string.<br/>
 Initial value is an empty string.<br/>
 This property allows to override the `Action` image with an MDL2 (the "metro" icon font) symbol. When the string is not the [name of an MDL2 symbol](https://msdn.microsoft.com/en-us/library/windows/apps/windows.ui.xaml.controls.symbol.aspx) (starting with an upper case), the image set on the action is displayed instead. Other platforms ignore the property and always show the image. 
 
-# App
-## Properties
-### win_theme
-// TODO
-
-
-
 Existing Tabris.js API Support
 ==============================
 This documents which established Tabris.js is already supported by the Windows 10 client. 
@@ -187,10 +180,8 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [ ] background 
    * [x] set
    * [ ] get
- * [ ] backgroundImage
- * [ ] bounds
-   * [ ] set
-   * [x] get
+ * [x] backgroundImage (:exclamation: Behaves differently - image is stretched, not tiled)
+ * [x] bounds
  * [x] enabled
  * [x] font
  * [x] highlightOnTouch 
@@ -206,8 +197,8 @@ This documents which established Tabris.js is already supported by the Windows 1
    * [x] set
    * [ ] get
  * [x] visible
- * [ ] cornerRadius 
- * [ ] elevation
+ * cornerRadius (will not be supported)
+ * elevation (will not be supported)
 
 ### Events
  * [x] "animationend" (widget, options)
@@ -218,10 +209,10 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] "resize" (widget, bounds, options)
  * [x] "swipe:{direction}" (widget, gesture)
  * [x] "tap" (widget, gesture)
- * [ ] "touchcancel" (widget, gesture)
- * [ ] "touchend" (widget, gesture)
- * [ ] "touchmove" (widget, gesture)
- * [ ] "touchstart" (widget, gesture)
+ * [x] "touchcancel" (widget, gesture)
+ * [x] "touchend" (widget, gesture)
+ * [x] "touchmove" (widget, gesture)
+ * [x] "touchstart" (widget, gesture)
 
 ## tabris.ui
  * [x] Creation
@@ -230,7 +221,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] activePage
  * [x] background
  * [ ] textColor
- * [ ] toolbarVisible
+ * [x] toolbarVisible
  * [ ] displayMode 
  * [ ] statusBarTheme
 
@@ -256,7 +247,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 ### Properties
  * [ ] alignment
- * [ ] image
+ * [x] image
  * [x] text
 
 ### Events
@@ -394,15 +385,15 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] state
 
 ## RadioButton
- * [ ] Creation
+ * [x] Creation
 
 ### Properties
- * [ ] selection
- * [ ] text
+ * [x] selection
+ * [x] text
 
 ### Events
- * [ ] "change:selection" (widget, selection, options)
- * [ ] "select" (widget, selection, options)
+ * [x] "change:selection" (widget, selection, options)
+ * [x] "select" (widget, selection, options)
 
 ## ScrollView
  * [x] Creation
@@ -411,7 +402,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] direction
 
 ### Events
- * [ ] "scroll" (widget, offset)
+ * [x] "scroll" (widget, offset) (:exclamation: partial - event is not fired for every change)
 
 ## SearchAction
  * [ ] Creation
@@ -463,11 +454,11 @@ This documents which established Tabris.js is already supported by the Windows 1
 ### Properties
  * [ ] paging
  * [x] selection
- * [ ] tabBarLocation
+ * [x] tabBarLocation (:exclamation: partial - bottom not supported yet)
 
 ### Events
- * [ ] "change:selection" (widget, selection, options)
- * [ ] "select" (widget, selection, options)
+ * [x] "change:selection" (widget, selection, options)
+ * [x] "select" (widget, selection, options)
 
 ## TextInput
  * [x] Creation
@@ -475,12 +466,12 @@ This documents which established Tabris.js is already supported by the Windows 1
 ### Properties
  * [ ] alignment
  * [ ] autoCapitalize
- * [ ] autoCorrect
+ * [x] autoCorrect
  * [ ] editable
  * [ ] keyboard
  * [x] message
  * [x] text
- * [ ] type
+ * [x] type (:exclamation: partial - currently only default and password supported)
 
 ### Events
  * [x] "accept" (widget, text, options)
@@ -500,23 +491,23 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [ ] lineSpacing
 
 ## ToggleButton
- * [ ] Creation
+ * [x] Creation
 
 ### Properties
  * [ ] alignment
  * [ ] image
- * [ ] selection
- * [ ] text
+ * [x] selection
+ * [x] text
 
 ### Events
- * [ ] "change:selection" (widget, selection, options)
- * [ ] "select" (widget, selection, options)
+ * [x] "change:selection" (widget, selection, options)
+ * [x] "select" (widget, selection, options)
 
 ## Video
- * [ ] Creation
+ * [x] Creation
 
 ### Properties
- * [ ] url
+ * [x] url
 
 ## WebView
  * [x] Creation
@@ -526,7 +517,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] url
 
 ### Events
- * [ ] "load" (widget)
+ * [x] "load" (widget)
  * [ ] "navigate" (widget, event)
 
 Other Features
@@ -538,12 +529,12 @@ Other Features
  * [x] Cordova build integration (:exclamation: partial - currently requires full sources)
  * [x] Splash Screen Configuration (via Cordova)
  * [x] Store/Start-Screen Tile Configuration (via Cordova)
- * [ ] Config.xml "content" preference support
- * [ ] Config.xml "EnableDeveloperConsole" preference support
- * [ ] Config.xml "UseStrictSSL" preference support
+ * [x] Config.xml "content" preference support
+ * [x] Config.xml "EnableDeveloperConsole" preference support
+ * [x] Config.xml "UseStrictSSL" preference support
  * [ ] Continues Integration
  * [ ] Local Build Download
  * [ ] Build Service
  * [ ] Developer App Tabris Connect integration
- * [ ] Share/Copy Console Log
+ * [x] Share/Copy Console Log
  * [ ] Array Buffer Support
