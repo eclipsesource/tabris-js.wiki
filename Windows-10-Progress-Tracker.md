@@ -1,7 +1,7 @@
 This document tracks the progress of the Windows 10 Tabris.js client development. 
 
-* Current Windows-App Version: 0.3.0
-* Current Tabris.js Version: 1.8.0
+* Current Windows-App Version: 0.4.0 
+* Current Tabris.js Version: 1.10.0
 
 Table of Contents
 =================
@@ -83,6 +83,14 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [ ] "backnavigation"
  * [ ] "pause"
  * [ ] "resume"
+ * [ ] "foreground"
+ * [ ] "background"
+ * [ ] "terminate" 
+
+## crypto
+
+### Methods
+ * [ ] getRandomValues(typedArray)
 
 ## tabris.device
  * [x] Creation
@@ -100,29 +108,6 @@ This documents which established Tabris.js is already supported by the Windows 1
 ### Events
  * [x] "change:orientation" (device, orientation, options)
 
-## Page
- * [x] Creation
-
-### Methods
- * [x] close()
- * [x] open()
-
-### Properties
- * [ ] image
- * [x] title
- * [x] topLevel
-
-### Events
- * [x] "appear" (widget)
- * [x] "disappear" (widget)
-
-## Drawer
- * [x] Creation
-
-### Methods
- * [x] close()
- * [x] open()
-
 ## window
 
 ### Methods
@@ -134,11 +119,43 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] setTimeout(callback, delay)
  * [x] setTimeout(callback, delay, param*)
 
+## InactivityTimer
+ * [x] Creation
+
+### Properties
+ * [x] delay
+
+### Methods
+ * [x] start
+ * [x] cancel
+
+### Events
+ * [x] "timeout" (target)
+
+## WebSocket
+ * [ ] Creation
+
+### Properties
+ * [ ] readyState
+ * [ ] protocol
+ * [ ] extensions
+ * [ ] binaryType
+
+### Events
+ * [ ] onopen
+ * [ ] onmessage
+ * [ ] onclose
+ * [ ] onerror
+
+### Methods
+ * [ ] send
+ * [ ] close
+
 ## XMLHttpRequest
 
-### Methos
+### Methods
  * [x] open(method, url, async, username, password)
- * [x] send(data) (:exclamation: partial - local file loading not supported)
+ * [x] send(data) (:exclamation: partial - local file loading not supported, binary data not supported)
  * [ ] abort
 
 ### Properties
@@ -231,6 +248,33 @@ This documents which established Tabris.js is already supported by the Windows 1
 ## ActivityIndicator
  * [x] Creation
 
+## Page
+ * [x] Creation
+
+### Methods
+ * [x] close()
+ * [x] open()
+
+### Properties
+ * [ ] image
+ * [x] title
+ * [x] topLevel
+
+### Events
+ * [x] "appear" (widget)
+ * [x] "disappear" (widget)
+
+## Drawer
+ * [x] Creation
+
+### Methods
+ * [x] close()
+ * [x] open()
+
+### Events
+ * [ ] "open" (widget)
+ * [ ] "close" (widget)
+
 ## Action
  * [x] Creation
 
@@ -294,7 +338,10 @@ This documents which established Tabris.js is already supported by the Windows 1
 * [x] strokeText
 * [x] fill
 * [x] stroke
-* [ ] measureText
+* measureText (:exclamation: Not supported by either clients)
+* [ ] getImageData
+* [ ] createImageData 
+* [ ] putImageData
 
 ## Cell
  * [x] Creation
@@ -443,6 +490,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 ### Properties
  * [ ] badge
  * [ ] image
+ * [ ] selectedImage
  * [x] title
 
 ## TabFolder
@@ -508,6 +556,20 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 ### Properties
  * [x] url
+ * [x] controlsVisible
+ * [x] autoPlay
+ * [x] state
+ * [x] speed
+ * [x] position
+ * [x] duration
+
+### Methods
+ * [x] play(speed)
+ * [x] pause()
+ * [x] seek(position)
+
+### Events
+ * [x] "change:state" (widget, state)
 
 ## WebView
  * [x] Creation
@@ -519,6 +581,11 @@ This documents which established Tabris.js is already supported by the Windows 1
 ### Events
  * [x] "load" (widget)
  * [ ] "navigate" (widget, event)
+ * [ ] "download" (widget, event)
+ * [ ] "message" (widget, event)
+
+### Methods
+ * [ ] postMessage(message, targetOrigin)
 
 Other Features
 ==============
