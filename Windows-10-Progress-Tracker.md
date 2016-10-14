@@ -179,7 +179,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 ## localStorage
 
 ### Methods
- * [x] setItem(key, value) (:exclamation: partial - [store size is limited 64K total](https://github.com/eclipsesource/tabris-windows/issues/20))
+ * [x] setItem(key, value)
  * [x] getItem(key)
  * [x] removeItem
  * [x] clear
