@@ -31,6 +31,12 @@ Allowed values are `"light"`, `"dark"` and `"default"`. <br/>
 Initial value is `"default"`.<br/>
 Same as above, but since the toolbar is not a separate widget in the tabris API, an additional property is required.
 
+### win_accentColors
+Allowed values are `null` (for system default) or an object `{light: <color>, dark: <color>, hightContrast: <color>}`
+Initial value is `null`.
+
+Overrides the system accent color for all three possible themes. All colors have to be given, even if the app only uses the dark or light theme. Colors are applied to some elements within certain widgets such as `ActivityIndicator`, `CheckBox` and `ProgressBar`.  
+
 # tabris.device
 ## Properties
 
