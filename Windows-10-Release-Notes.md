@@ -1,11 +1,11 @@
-The Windows 10 (Universal Windows App) client for Tabris.js is currently in alpha development. Until it is on-par with the Android and iOS clients this document will provide a temporary home for release notes and documentation. You may also want to visit the [[Progress Tracker|Windows-10-Progress-Tracker]] page or view [open issues](https://github.com/eclipsesource/tabris-js/labels/windows) related to windows support.
+The Windows 10 (Universal Windows App) client for Tabris.js is currently in development. Until it is on-par with the Android and iOS clients this document will provide a temporary home for release notes and documentation. You may also want to visit the [[Progress Tracker|Windows-10-Progress-Tracker]] page or view [open issues](https://github.com/eclipsesource/tabris-js/labels/windows) related to windows support.
 
 A "Technical Preview" version can be downloaded [from the windows store](https://www.microsoft.com/en-us/store/apps/tabrisjs/9nblggh4m014).
 
 ## General notes 
 ### The Developer Client
 
-The developer client for windows is mostly identical [to those on iOS/Android](https://tabrisjs.com/documentation/latest/getting-started), with some minor differences:
+The developer client for windows is mostly identical [to those on iOS/Android](https://tabrisjs.com/documentation/latest/getting-started), with some minor differences in the preview phase:
  * No log-in required
  * No integration with tabrisjs.com
  * Only includes examples that are at least partially working on windows.
@@ -21,6 +21,32 @@ You can point the developer app to an URL that provides a working Tabris.js app.
    * `tabris: "https://tabrisjs.com/downloads/nightly/tabris.tgz"`.
 
 ## Release notes
+
+### Version 0.4
+* Released on October 17, 2016
+* Build on Tabris.js 1.10.0
+* Support for widgets 
+  * `Canvas` & `CanvasContext` (Except methods `getImageData`, `createImageData` and `putImageData`) 
+  * `RadioButton` 
+  * `ToggleButton` 
+  * `Video`
+* Support for `InactivityTimer`
+* Support for properties
+  * `Widget.backgroundImage`
+  * `tabris.ui.toolbarVisible` 
+  * `Button.image`
+  * `TabFolder.tabBarLocation` (except `"bottom"`)
+  * `TextInput.autoCorrect`
+  * `TextInput.type` (only `"default"` and `"password"`)
+* Support for Events
+  * `Widget.touchstart`, `Widget.touchmove`, `Widget.touchend` and `Widget.touchcancel` 
+  * `ScrollView.scroll`
+  * `TabFolder.select`
+  * `WebView.load` 
+* New windows-only property `win_accentColors` on `tabris.ui`. Allows you to override the use accent color set in the system settings. See [[Progress Tracker|Windows-10-Progress-Tracker#win_accentcolors]] for more information.
+* Copy or share console log.
+* Fixed size limitation of `localStorage`
+* Many small bugfixes.
 
 ### Version 0.3
 * Released on May 5, 2016
