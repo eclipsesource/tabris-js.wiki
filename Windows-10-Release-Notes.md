@@ -25,24 +25,24 @@ You can point the developer app to an URL that provides a working Tabris.js app.
 ### Version 0.4
 * Released on October 17, 2016
 * Build on Tabris.js 1.10.0
-* Support for widgets 
+* Support for widgets:
   * `Canvas` & `CanvasContext` (Except methods `getImageData`, `createImageData` and `putImageData`) 
   * `RadioButton` 
   * `ToggleButton` 
   * `Video`
-* Support for `InactivityTimer`
-* Support for properties
+* Support for properties:
   * `Widget.backgroundImage`
   * `tabris.ui.toolbarVisible` 
   * `Button.image`
   * `TabFolder.tabBarLocation` (except `"bottom"`)
   * `TextInput.autoCorrect`
   * `TextInput.type` (only `"default"` and `"password"`)
-* Support for Events
+* Support for events:
   * `Widget.touchstart`, `Widget.touchmove`, `Widget.touchend` and `Widget.touchcancel` 
   * `ScrollView.scroll`
   * `TabFolder.select`
   * `WebView.load` 
+* Support for `InactivityTimer`
 * New windows-only property `win_accentColors` on `tabris.ui`. Allows you to override the use accent color set in the system settings. See [[Progress Tracker|Windows-10-Progress-Tracker#win_accentcolors]] for more information.
 * Copy or share console log.
 * Fixed size limitation of `localStorage`
