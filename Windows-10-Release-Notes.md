@@ -43,7 +43,7 @@ You can point the developer app to an URL that provides a working Tabris.js app.
   * `TabFolder.select`
   * `WebView.load` 
 * Support for `InactivityTimer`
-* New windows-only property `win_accentColors` on `tabris.ui`. Allows you to override the use accent color set in the system settings. See [[Progress Tracker|Windows-10-Progress-Tracker#win_accentcolors]] for more information.
+* New windows-only property `win_accentColors` on `tabris.ui`. Allows you to override the user accent color set in the system settings. See [[Progress Tracker|Windows-10-Progress-Tracker#win_accentcolors]] for more information.
 * Copy or share console log.
 * Fixed size limitation of `localStorage`
 * Many small bugfixes.
