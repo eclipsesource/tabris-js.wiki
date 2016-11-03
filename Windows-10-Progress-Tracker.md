@@ -161,12 +161,12 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 ### Methods
  * [x] open(method, url, async, username, password)
- * [x] send(data) (:exclamation: partial - local file loading not supported, binary data not supported)
- * [ ] abort
+ * [x] send(data) (:exclamation: partial - local file loading not supported)
+ * [x] abort
 
 ### Properties
  * [x] readyState
- * [ ] timeout
+ * [x] timeout
  * [x] response
  * [x] responseText
  * [x] status
@@ -174,12 +174,12 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] withCredentials
 
 ### Events
- * [x] readystatechange (:exclamation: partial - not triggered in all cases)
+ * [x] readystatechange
  * [x] load
  * [x] loadend
- * [x] progress (:exclamation: partial - not triggered in all cases)
- * [x] abort (:exclamation: partial - not triggered in all cases)
- * [ ] timeout
+ * [x] progress
+ * [x] abort
+ * [x] timeout
  * [ ] error
 
 ## localStorage
