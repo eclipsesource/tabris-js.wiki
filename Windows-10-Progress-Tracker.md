@@ -346,7 +346,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 * [x] stroke
 * measureText (:exclamation: Not supported by either clients)
 * getImageData (:exclamation: Doesn't work before canvas is ready. See tabris.js issue #1009)
-* putImageData
+* [x] putImageData
 
 ## Cell
  * [x] Creation
