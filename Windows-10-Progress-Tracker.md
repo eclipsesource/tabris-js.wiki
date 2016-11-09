@@ -469,25 +469,25 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [ ] "input" (widget, text, options)
 
 ## Slider
- * [ ] Creation
+ * [x] Creation
 
 ### Properties
- * [ ] maximum
- * [ ] minimum
- * [ ] selection
+ * [x] maximum
+ * [x] minimum
+ * [x] selection
 
 ### Events
- * [ ] "change:selection" (widget, selection, options)
- * [ ] "select" (widget, selection, options)
+ * [x] "change:selection" (widget, selection, options)
+ * [x] "select" (widget, selection, options)
 
 ## Switch
 
 ### Properties
- * [ ] selection
+ * [x] selection
 
 ### Events
- * [ ] "change:selection" (widget, selection, options)
- * [ ] "select" (widget, selection, options)
+ * [x] "change:selection" (widget, selection, options)
+ * [x] "select" (widget, selection, options)
 
 ## Tab
  * [x] Creation (:exclamation: partial - no styling/colors supported)
