@@ -597,16 +597,17 @@ Other Features
 [Back to TOC](#table-of-contents)
 
  * [x] Cordova Plug-In support (:exclamation: partial - most don't work)
- * [ ] Loading cordova.js from local file system when in remote mode
+ * [x] Loading cordova.js from local file system when in remote mode
  * [x] Cordova build integration (:exclamation: partial - currently requires full sources)
  * [x] Splash Screen Configuration (via Cordova)
  * [x] Store/Start-Screen Tile Configuration (via Cordova)
  * [x] Config.xml "content" preference support
  * [x] Config.xml "EnableDeveloperConsole" preference support
  * [x] Config.xml "UseStrictSSL" preference support
+ * [ ] Config.xml splash screen preferences support
  * [ ] Continues Integration
- * [ ] Local Build Download
+ * [x] Local Build Download
  * [ ] Build Service
  * [ ] Developer App Tabris Connect integration
  * [x] Share/Copy Console Log
- * [ ] Array Buffer Support
+ * [x] Array Buffer Support
