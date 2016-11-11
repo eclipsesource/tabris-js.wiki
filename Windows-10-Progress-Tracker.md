@@ -1,7 +1,7 @@
 This document tracks the progress of the Windows 10 Tabris.js client development. 
 
-* Current Windows-App Version: 0.4.0 
-* Current Tabris.js Version: 1.10.0
+* Current Windows-App Version: 0.5.0 
+* Current Tabris.js Version: 1.11.0
 
 Table of Contents
 =================
@@ -161,7 +161,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 ### Methods
  * [x] open(method, url, async, username, password)
- * [x] send(data) (:exclamation: partial - local file loading not supported)
+ * [x] send(data) 
  * [x] abort
 
 ### Properties
@@ -598,13 +598,12 @@ Other Features
 
  * [x] Cordova Plug-In support (:exclamation: partial - most don't work)
  * [x] Loading cordova.js from local file system when in remote mode
- * [x] Cordova build integration (:exclamation: partial - currently requires full sources)
- * [x] Splash Screen Configuration (via Cordova)
+ * [x] Cordova build integration 
+ * [x] Splash Screen Configuration (via Cordova) (:exclamation: partial - not all preferences supported)
  * [x] Store/Start-Screen Tile Configuration (via Cordova)
  * [x] Config.xml "content" preference support
  * [x] Config.xml "EnableDeveloperConsole" preference support
  * [x] Config.xml "UseStrictSSL" preference support
- * [ ] Config.xml splash screen preferences support
  * [ ] Continues Integration
  * [x] Local Build Download
  * [ ] Build Service
