@@ -619,7 +619,7 @@ Other Features
 [Back to TOC](#table-of-contents)
 
 # 2.0 Todo
-These are the remaining tasks to be done on the windows client for a official release based on 2.0. Remove completed tasks. 
+These are the remaining tasks to be done on the windows client for an official release based on 2.0. Remove completed tasks. 
 
 Roughly in order of priority:
 
