@@ -8,7 +8,7 @@ Table of Contents
  * [Windows-only API](#windows-only-api)
  * [Existing Tabris.js API Support](#existing-tabrisjs-api-support)
  * [Other Features](#other-features)
- * [2.0 Todo](#todo)
+ * [2.0 Todo](#20-todo)
 
 Windows-only API
 ================
@@ -616,7 +616,9 @@ Other Features
 [Back to TOC](#table-of-contents)
 
 # 2.0 Todo
-These are the remaining tasks to be done on the windows client for a public release (2.0). Roughly in order of priority:
+These are the remaining tasks to be done on the windows client for a official release based on 2.0. Remove completed tasks. 
+
+Roughly in order of priority:
 
  * Support new protocol version
  * tabris.app events support
