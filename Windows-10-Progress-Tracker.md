@@ -24,13 +24,15 @@ Allowed values are `"light"`, `"dark"` and `"default"`. <br/>
 Initial value is `"default"`.<br/>
 When set to default the theme is inherited from the parent, or in case of `tabris.ui` (which is the root element) from the OS settings.
 
-# tabris.ui
+# NavigationView
 ## Properties
 
 ### win_toolbarTheme
 Allowed values are `"light"`, `"dark"` and `"default"`. <br/>
 Initial value is `"default"`.<br/>
 Same as above, but since the toolbar is not a separate widget in the tabris API, an additional property is required.
+
+# tabris.ui
 
 ### win_accentColors
 Allowed values are `null` (for system default) or an object `{light: <color>, dark: <color>, hightContrast: <color>}`
@@ -632,7 +634,6 @@ Roughly in order of priority:
  * Gesture event properties support
  * ScrollView scrollToX/Y methods support
  * ImageView load event support
- * tabris.ui displayMode/statusBarTheme support
  * TextView complete markup support
  * TabFolder paging property support
  * tabris.app reload() support
