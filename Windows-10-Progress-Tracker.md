@@ -657,6 +657,7 @@ Considered optional for a public release, still in order of priority:
  * ToggleButton image support
  * Layout Bug fixes (issues #29, #59 and #62)
  * ScrollView scroll event precision fix (for parallax)
+ * WebSocket support
  * Support inline Drawer
  * installPatch support 
  * crypto support
