@@ -1,13 +1,14 @@
 This document tracks the progress of the Windows 10 Tabris.js client development. 
 
-* Current Windows-App Version: 0.5.0 
-* Current Tabris.js Version: 1.11.0
+* Upcoming Windows-App Version: 2.0.0 
+* Upcoming Tabris.js Version: 2.0
 
 Table of Contents
 =================
  * [Windows-only API](#windows-only-api)
  * [Existing Tabris.js API Support](#existing-tabrisjs-api-support)
  * [Other Features](#other-features)
+ * [2.0 Todo](#todo)
 
 Windows-only API
 ================
@@ -180,7 +181,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] progress
  * [x] abort
  * [x] timeout
- * [ ] error
+ * [x] error
 
 ## localStorage
 
@@ -610,3 +611,45 @@ Other Features
  * [ ] Developer App Tabris Connect integration
  * [x] Share/Copy Console Log
  * [x] Array Buffer Support
+
+==============
+[Back to TOC](#table-of-contents)
+
+# 2.0 Todo
+These are the remaining tasks to be done on the windows client for a public release (2.0). Roughly in order of priority:
+
+ * Support new protocol version
+ * tabris.app events support
+ * CollectionView complete support
+ * SearchAction support
+ * TextInput type, keyboard properties support
+ * Drawer events support
+ * Gesture event properties support
+ * ImageView load event support
+ * tabris.ui displayMode/statusBarTheme support
+ * TextView complete markup support
+ * TabFolder paging property support
+ * tabris.app reload() support
+ * background/textColor getter support
+ * WebView navigate/download events
+ * Remaining animation properties support (repeat, reverse, easing)
+ * Revise theme transitions (NavigationView, CollectionView)
+
+Considered optional for a public release, still in order of priority:
+ * WebView messaging API support
+ * TabFolder styling support (colors, images, font, barPlacement, possibly Hub/Panorma support)
+ * TextInput alignment, autoCapitalize, editable properties support
+ * TextView maxLines and lineSpacing properties support
+ * Real baseline layouting support
+ * Alternate button styling
+ * ImageView tint color support
+ * Button/ToggleButton alignment support
+ * Revise AppBar width (like MS News app)
+ * Styleable NavigationBar
+ * ToggleButton image support
+ * Layout Bug fixes (issues #29, #59 and #62)
+ * ScrollView scroll event precision fix (for parallax)
+ * Support inline Drawer
+ * installPatch support 
+ * crypto support
+
