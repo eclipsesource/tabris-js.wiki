@@ -642,6 +642,7 @@ Roughly in order of priority:
  * Revise theme transitions (NavigationView, CollectionView)
 
 Considered optional for a public release, still in order of priority:
+ + StatusBar/NavigationBar support
  * WebView messaging API support
  * TabFolder styling support (colors, images, font, barPlacement, possibly Hub/Panorma support)
  * TextInput alignment, autoCapitalize, editable properties support
