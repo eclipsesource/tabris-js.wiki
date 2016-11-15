@@ -238,20 +238,6 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] "touchmove" (widget, gesture)
  * [x] "touchstart" (widget, gesture)
 
-## tabris.ui
- * [x] Creation
-
-### Properties
- * [x] activePage
- * [x] background
- * [ ] textColor
- * [x] toolbarVisible
- * [ ] displayMode 
- * [ ] statusBarTheme
-
-### Events
- * [x] "change:activePage" (ui, page, options)
-
 ## ActivityIndicator
  * [x] Creation
 
@@ -404,6 +390,9 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] append(child, child*)
  * [x] append(collection)
 
+## ContentView
+ * [ ] Creation
+
 ## ImageView
  * [x] Creation
 
@@ -414,6 +403,11 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 ### Events
  * [ ] load
+
+## NavigationView
+ * [ ] Creation
+
+...???...
 
 ## Picker
  * [x] Creation
@@ -454,6 +448,10 @@ This documents which established Tabris.js is already supported by the Windows 1
 ### Properties
  * [x] direction
 
+### Methods
+ * [ ] scrollToX
+ * [ ] scrollToY
+
 ### Events
  * [x] "scroll" (widget, offset) (:exclamation: partial - event is not fired for every change)
 
@@ -480,6 +478,11 @@ This documents which established Tabris.js is already supported by the Windows 1
 ### Events
  * [x] "change:selection" (widget, selection, options)
  * [x] "select" (widget, selection, options)
+
+## StatusBar
+ * [ ] Creation
+
+...???...
 
 ## Switch
 
@@ -620,13 +623,14 @@ These are the remaining tasks to be done on the windows client for a official re
 
 Roughly in order of priority:
 
- * Support new protocol version
+ * Support new protocol version (including ContentView, NavigationView)
  * tabris.app events support
  * CollectionView complete support
  * SearchAction support
  * TextInput type, keyboard properties support
  * Drawer events support
  * Gesture event properties support
+ * ScrollView scrollToX/Y methods support
  * ImageView load event support
  * tabris.ui displayMode/statusBarTheme support
  * TextView complete markup support
@@ -654,5 +658,6 @@ Considered optional for a public release, still in order of priority:
  * Support inline Drawer
  * installPatch support 
  * crypto support
+ * TabFolder scroll event
  * Full config.xml support (splash screen duration, progress ring color, etc.)
 
