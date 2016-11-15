@@ -654,4 +654,5 @@ Considered optional for a public release, still in order of priority:
  * Support inline Drawer
  * installPatch support 
  * crypto support
+ * Full config.xml support (splash screen duration, progress ring color, etc.)
 
