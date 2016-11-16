@@ -653,6 +653,7 @@ Considered optional for a public release, still in order of priority:
  * ImageView tint color support
  * Button/ToggleButton alignment support
  * Revise AppBar width (like MS News app)
+ * Support Page/NavigationBar image
  * Styleable NavigationBar
  * ToggleButton image support
  * Layout Bug fixes (issues #29, #59 and #62)
