@@ -527,10 +527,10 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [ ] autoCapitalize
  * [x] autoCorrect
  * [ ] editable
- * [ ] keyboard
+ * [x] keyboard
  * [x] message
  * [x] text
- * [x] type (:exclamation: partial - currently only default and password supported)
+ * [x] type (:exclamation: partial - search not yet supported)
 
 ### Events
  * [x] "accept" (widget, text, options)
@@ -544,7 +544,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 ### Properties
  * [x] alignment
- * [x] markupEnabled ( :exclamation: partial - currently supports only &lt;b&gt;)
+ * [x] markupEnabled ( :exclamation: partial - &lt;a&gt;, &lt;ins&gt;, &lt;del&gt;, &lt;br&gt; not supported)
  * [ ] maxLines
  * [x] text
  * [ ] lineSpacing
