@@ -629,7 +629,7 @@ Roughly in order of priority:
  * tabris.app events support
  * CollectionView complete support
  * SearchAction support
- * TextInput type, keyboard properties support
+ * TextInput type "search"
  * Drawer events support
  * Gesture event properties support
  * ScrollView scrollToX/Y methods support
