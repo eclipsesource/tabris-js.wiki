@@ -198,7 +198,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 ## Widget 
 
 ### Methods
- * [x] animate(properties, options) (:exclamation: partial - some options not supported)
+ * [x] animate(properties, options)
  * [x] appendTo(parent)
  * [x] dispose()
 
@@ -638,7 +638,6 @@ Roughly in order of priority:
  * tabris.app reload() support
  * background/textColor getter support
  * WebView navigate/download events
- * Remaining animation properties support (repeat, reverse, easing)
  * Revise theme transitions (NavigationView, CollectionView)
 
 Considered optional for a public release, still in order of priority:
