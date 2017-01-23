@@ -230,8 +230,8 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] "animationend" (widget, options)
  * [x] "animationstart" (widget, options)
  * [x] "longpress" (widget, gesture)
- * [x] "pan" (widget, gesture) ( :exclamation: partial - missing event parameters)
- * [x] "pan:{direction}" (widget, gesture) ( :exclamation: partial - missing event parameters)
+ * [x] "pan" (widget, gesture)
+ * [x] "pan:{direction}" (widget, gesture)
  * [x] "resize" (widget, bounds, options)
  * [x] "swipe:{direction}" (widget, gesture)
  * [x] "tap" (widget, gesture)
@@ -631,7 +631,6 @@ Roughly in order of priority:
  * SearchAction support
  * TextInput type "search"
  * Drawer events support
- * Gesture event properties support
  * ScrollView scrollToX/Y methods support
  * ImageView load event support
  * TextView complete markup support
