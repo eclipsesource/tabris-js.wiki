@@ -632,7 +632,6 @@ Roughly in order of priority:
  * TextInput type "search"
  * Drawer events support
  * ScrollView scrollToX/Y methods support
- * ImageView load event support
  * TextView complete markup support
  * TabFolder paging property support
  * tabris.app reload() support
