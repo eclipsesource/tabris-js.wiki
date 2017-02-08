@@ -586,8 +586,8 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] Creation
 
 ### Properties
- * [x] html
- * [x] url
+ * [x] html ( :exclamation: partial - no getter)
+ * [x] url ( :exclamation: partial - no getter)
 
 ### Events
  * [x] "load" (widget)
