@@ -32,14 +32,6 @@ Allowed values are `"light"`, `"dark"` and `"default"`. <br/>
 Initial value is `"default"`.<br/>
 Same as above, but since the toolbar is not a separate widget in the tabris API, an additional property is required.
 
-# tabris.ui
-
-### win_accentColors
-Allowed values are `null` (for system default) or an object `{light: <color>, dark: <color>, hightContrast: <color>}`
-Initial value is `null`.
-
-Overrides the system accent color for all three possible themes. All colors have to be given, even if the app only uses the dark or light theme. Colors are applied to some elements within certain widgets such as `ActivityIndicator`, `CheckBox` and `ProgressBar`.  
-
 # tabris.device
 ## Properties
 
@@ -253,7 +245,6 @@ This documents which established Tabris.js is already supported by the Windows 1
 ### Properties
  * [ ] image
  * [x] title
- * [x] topLevel
 
 ### Events
  * [x] "appear" (widget)
@@ -263,8 +254,8 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] Creation
 
 ### Methods
- * [x] close()
- * [x] open()
+ * [ ] close()
+ * [ ] open()
 
 ### Events
  * [ ] "open" (widget)
@@ -591,7 +582,7 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 ### Events
  * [x] "load" (widget)
- * [ ] "navigate" (widget, event)
+ * [x] "navigate" (widget, event)
  * [ ] "download" (widget, event)
  * [ ] "message" (widget, event)
 
@@ -610,6 +601,7 @@ Other Features
  * [x] Config.xml "content" preference support
  * [x] Config.xml "EnableDeveloperConsole" preference support
  * [x] Config.xml "UseStrictSSL" preference support
+ * [ ] Config.xml "accentColors" preference support
  * [ ] Continues Integration
  * [x] Local Build Download
  * [ ] Build Service
@@ -624,11 +616,9 @@ Other Features
 These are the remaining tasks to be done on the windows client for an official release based on 2.0. Remove completed tasks. 
 
 Roughly in order of priority:
-
- * Support new protocol version (including ContentView, NavigationView)
- * tabris.app events support
  * CollectionView complete support
  * SearchAction support
+ * tabris.app events support
  * TextInput type "search"
  * Drawer events support
  * ScrollView scrollToX/Y methods support
@@ -636,7 +626,7 @@ Roughly in order of priority:
  * TabFolder paging property support
  * tabris.app reload() support
  * background/textColor getter support
- * WebView navigate/download events
+ * WebView download events
  * Revise theme transitions (NavigationView, CollectionView)
 
 Considered optional for a public release, still in order of priority:
