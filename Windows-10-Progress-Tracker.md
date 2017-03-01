@@ -254,8 +254,8 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] Creation
 
 ### Methods
- * [ ] close()
- * [ ] open()
+ * [x] close()
+ * [x] open()
 
 ### Events
  * [ ] "open" (widget)
@@ -384,7 +384,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [x] append(collection)
 
 ## ContentView
- * [ ] Creation
+ * [x] Creation
 
 ## ImageView
  * [x] Creation
@@ -395,12 +395,19 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [ ] tintColor
 
 ### Events
- * [ ] load
+ * [x] load
 
 ## NavigationView
- * [ ] Creation
+ * [x] Creation
 
-...???...
+### Properties
+ * [x] drawerActionVisible
+ * [ ] toolbarVisible
+ * [x] toolbarColor
+ * [x] titleTextColor
+ * [x] actionColor
+ * [x] actionTextColor
+ * [ ] animated
 
 ## Picker
  * [x] Creation
@@ -539,6 +546,7 @@ This documents which established Tabris.js is already supported by the Windows 1
  * [ ] maxLines
  * [x] text
  * [ ] lineSpacing
+ * [ ] selectable
 
 ## ToggleButton
  * [x] Creation
