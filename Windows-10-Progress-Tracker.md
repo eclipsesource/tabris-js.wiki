@@ -82,10 +82,10 @@ This documents which established Tabris.js is already supported by the Windows 1
 
 ### Events
  * [ ] "backnavigation"
- * [ ] "pause"
- * [ ] "resume"
- * [ ] "foreground"
- * [ ] "background"
+ * [x] "pause"
+ * [x] "resume"
+ * [x] "foreground"
+ * [x] "background"
  * [ ] "terminate" 
 
 ## crypto
